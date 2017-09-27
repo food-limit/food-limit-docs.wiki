@@ -2,7 +2,7 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 
 ## Gestion de projet
 
-[Trello Food Limit](https://trello.com/b/2bNF9nE5/food-limit)
+[Trello](https://trello.com/b/2bNF9nE5/food-limit)
 
 ## Cahier des charges
 
