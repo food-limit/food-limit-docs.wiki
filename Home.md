@@ -15,5 +15,8 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 ## Compte-rendus
 [CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)
 
+## Choix techniques
+[Choix techniques v1.0](https://drive.google.com/open?id=0B0F7AQnPuO3vNHdVai01djd6dEE)
+
 ## Standard de programmation
 [Standard de programmation v1.0](https://drive.google.com/open?id=0B7fyQQmKX3jOSmVYeHBGZmlwRFE)
