@@ -12,6 +12,9 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [Kick-off v1.1](https://drive.google.com/open?id=0B0F7AQnPuO3vMXhCVmZrQktjZDg)  
 [Kick-off v1.0](https://drive.google.com/open?id=0B0F7AQnPuO3vSWZMVW1zYVA1QkE)
 
+## Lettres d'informations 
+[Newsletters](https://drive.google.com/open?id=1fpwQwdf4FQnQ-OEHKG8mtIQGUMLFeBJK) 
+
 ## Compte-rendus
 [CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)
 
