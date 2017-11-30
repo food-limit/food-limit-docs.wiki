@@ -12,8 +12,8 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [Cahier des charges v1.0](https://drive.google.com/open?id=1wpOJ7hJK_7TutfBHn6PPi8f7yrHuVXyU)
 
 ## Présentations
-[Kick-off v1.1](https://drive.google.com/open?id=0B0F7AQnPuO3vMXhCVmZrQktjZDg)  
-[Kick-off v1.0](https://drive.google.com/open?id=0B0F7AQnPuO3vSWZMVW1zYVA1QkE)
+[Kick-off v1.1](https://drive.google.com/open?id=13elfrcj9E1Tx_2Kfb9K4zA_wF-_b0RXH)  
+[Kick-off v1.0](https://drive.google.com/open?id=1pyEZAqDhJaLV4KJ4TQQ0NwitYT3hv2m4)
 
 ## Lettres d'informations 
 [Newsletters](https://drive.google.com/drive/folders/0B0F7AQnPuO3vbTZaaU1TaUEwYnM) 
@@ -25,8 +25,8 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)
 
 ## Choix techniques
-[Choix techniques v1.1](https://drive.google.com/open?id=1RusVtXaqk_T61p4mD6jsW_W7dQPJ_D7B)  
-[Choix techniques v1.0](https://drive.google.com/open?id=0B0F7AQnPuO3vNHdVai01djd6dEE)
+[Choix techniques v1.1](https://drive.google.com/open?id=1clNEnOylHXLJEuAd8Yypytf8LObHMCb6)  
+[Choix techniques v1.0](https://drive.google.com/open?id=1QPlVpT78QnT1vLrkF0Jrh0v7ef2EZidU)
 
 ## Standard de programmation
 [Standard de programmation v1.0](https://drive.google.com/open?id=0B7fyQQmKX3jOSmVYeHBGZmlwRFE)
