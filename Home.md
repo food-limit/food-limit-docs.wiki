@@ -1,5 +1,8 @@
 Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 
+## Site officiel
+[Food Limit](https://food-limit.github.io)  
+
 ## Gestion de projet
 [Trello](https://trello.com/b/2bNF9nE5/food-limit)
 
@@ -14,6 +17,9 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 
 ## Lettres d'informations 
 [Newsletters](https://drive.google.com/drive/folders/0B0F7AQnPuO3vbTZaaU1TaUEwYnM) 
+
+## API Documentation
+[API Doc](https://food-limit.github.io/api-documentation/)  
 
 ## Compte-rendus
 [CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)
