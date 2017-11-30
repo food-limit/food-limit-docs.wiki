@@ -7,7 +7,7 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [Trello](https://trello.com/b/2bNF9nE5/food-limit)
 
 ## Cahier des charges
-[Cahier des charges v1.2](https://drive.google.com/open?id=0B0F7AQnPuO3vRE5BeUsyY201M2M)  
+[Cahier des charges v1.2](https://drive.google.com/open?id=0B0F7AQnPuO3vbWtEdDRtNEdIVUE)  
 [Cahier des charges v1.1](https://drive.google.com/open?id=0B0F7AQnPuO3vdzlxZVlYTC1yLXM)  
 [Cahier des charges v1.0](https://drive.google.com/open?id=0B0F7AQnPuO3vWVdsTmdEcl9GRWs)
 
