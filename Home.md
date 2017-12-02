@@ -1,33 +1,39 @@
 Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 
-## Site officiel
+## Général
+
+### Site officiel
 [Food Limit](https://food-limit.github.io)  
 
-## Gestion de projet
+### Gestion de projet
 [Trello](https://trello.com/b/2bNF9nE5/food-limit)   
 
-## Cahier des charges
+## Aspects fonctionnels
+
+### Cahier des charges
 [Cahier des charges v1.2](https://drive.google.com/open?id=0B0F7AQnPuO3vbWtEdDRtNEdIVUE)     
 [Cahier des charges v1.1](https://drive.google.com/open?id=1xUo0L1QwmO0l7C6XQ35J6Q9QUChlj1_s)     
 [Cahier des charges v1.0](https://drive.google.com/open?id=1wpOJ7hJK_7TutfBHn6PPi8f7yrHuVXyU)   
 
-## Présentations
+### Présentations
 [Kick-off v1.1](https://drive.google.com/open?id=13elfrcj9E1Tx_2Kfb9K4zA_wF-_b0RXH)     
 [Kick-off v1.0](https://drive.google.com/open?id=1pyEZAqDhJaLV4KJ4TQQ0NwitYT3hv2m4)   
 
-## Lettres d'informations 
+### Lettres d'informations 
 [Newsletters](https://drive.google.com/drive/folders/0B0F7AQnPuO3vbTZaaU1TaUEwYnM)    
 
-## API Documentation
-[API Doc](https://food-limit.github.io/api-documentation/)      
-
-## Compte-rendus
+### Compte-rendus
 [CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)   
 
-## Choix techniques
+## Aspects techniques     
+
+### Choix techniques
 [Choix techniques v2.0](https://drive.google.com/open?id=1KxJRvZ4Ff8agmkocMMSHXHBQ5czTtY9i)   
 [Choix techniques v1.1](https://drive.google.com/open?id=1clNEnOylHXLJEuAd8Yypytf8LObHMCb6)    
 [Choix techniques v1.0](https://drive.google.com/open?id=1QPlVpT78QnT1vLrkF0Jrh0v7ef2EZidU)   
 
-## Standard de programmation
+### Standard de programmation
 [Standard de programmation v1.0](https://drive.google.com/open?id=0B7fyQQmKX3jOSmVYeHBGZmlwRFE)  
+
+### API Documentation
+[API Doc](https://food-limit.github.io/api-documentation/) 
