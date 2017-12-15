@@ -23,7 +23,10 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [Newsletters](https://drive.google.com/drive/folders/0B0F7AQnPuO3vbTZaaU1TaUEwYnM)    
 
 ### Compte-rendus
-[CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)   
+[CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)  
+
+### Rapports d'architecture
+[Rapport d'architecture V1](https://drive.google.com/open?id=1Muut5ZLL7k2G0Nt6ICnP93LREa6KP-xi)   
 
 ## Aspects techniques     
 
