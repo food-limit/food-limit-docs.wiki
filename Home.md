@@ -26,7 +26,10 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)  
 
 ### Rapports d'architecture
-[Rapport d'architecture V1](https://drive.google.com/open?id=1Muut5ZLL7k2G0Nt6ICnP93LREa6KP-xi)   
+[Rapport d'architecture V1](https://drive.google.com/open?id=1A7_IwMUJmbk0xS_X2h3461v-moua1uGr)   
+
+### Livrables
+[Livrable V1](https://drive.google.com/open?id=1Muut5ZLL7k2G0Nt6ICnP93LREa6KP-xi)   
 
 ## Aspects techniques     
 
