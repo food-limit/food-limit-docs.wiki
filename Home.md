@@ -31,7 +31,7 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [Rapport d'architecture V1](https://drive.google.com/open?id=1A7_IwMUJmbk0xS_X2h3461v-moua1uGr)   
 
 ### Livrables
-[Livrable V2](https://drive.google.com/open?id=169ZBQeArqN5NwFAkN_g2JIR-ELSiSLk_)  
+[Livrable V2](https://drive.google.com/open?id=1sS-eHguTbg8OhdADzISpffAqUp39kg2H)  
 [Livrable V1](https://drive.google.com/open?id=1Muut5ZLL7k2G0Nt6ICnP93LREa6KP-xi)   
 
 ## Aspects techniques     
