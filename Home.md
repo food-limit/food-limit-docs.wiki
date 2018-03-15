@@ -27,9 +27,11 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [CR Réunions](https://drive.google.com/open?id=0B4iy2XCN4KtKRjJYQURkY0JqUUU)  
 
 ### Rapports d'architecture
+[Rapport d'architecture V2](https://drive.google.com/open?id=19Ty3bU6KM0KfPLgzWv_g57yV9Atzsizq)  
 [Rapport d'architecture V1](https://drive.google.com/open?id=1A7_IwMUJmbk0xS_X2h3461v-moua1uGr)   
 
 ### Livrables
+[Livrable V2](https://drive.google.com/open?id=169ZBQeArqN5NwFAkN_g2JIR-ELSiSLk_)  
 [Livrable V1](https://drive.google.com/open?id=1Muut5ZLL7k2G0Nt6ICnP93LREa6KP-xi)   
 
 ## Aspects techniques     
@@ -43,6 +45,7 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [Standard de programmation v1.0](https://drive.google.com/open?id=0B7fyQQmKX3jOSmVYeHBGZmlwRFE)  
 
 ### Java Documentation
+[Javadoc V2](https://drive.google.com/open?id=1ftaGM8tHbZeCfBs3heAH_e-ln9RTsdVR)  
 [Javadoc V1](https://drive.google.com/open?id=1-FJyZXDJt10pw-RS6yI1j60E2VvCSFci)  
 
 ### API Documentation
