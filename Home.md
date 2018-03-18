@@ -16,7 +16,7 @@ Bienvenue sur le portail du fond documentaire pour l'application _Food Limit_.
 [Cahier des charges v1.0](https://drive.google.com/open?id=1wpOJ7hJK_7TutfBHn6PPi8f7yrHuVXyU)   
 
 ### Présentations
-[Livraison finale](https://drive.google.com/open?id=1T8pP3fR8EMrTTnmXQ-ena6GBtVpKNEBm)    
+[Livraison finale](https://drive.google.com/open?id=1oVYWgIfBCH3DhAwWmGeN08g3aLiQbKo3)      
 [Architecture V1](https://drive.google.com/file/d/1ECnPYLUKQw7YcfXr9u1eUk3i-jPi4ERF)  
 [Kick-off](https://drive.google.com/open?id=13elfrcj9E1Tx_2Kfb9K4zA_wF-_b0RXH) 
 
